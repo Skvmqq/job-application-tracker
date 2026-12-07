@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & Local Databases
+.env
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Node / React (for Phase 3+)
+node_modules/
+dist/
+build/
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
